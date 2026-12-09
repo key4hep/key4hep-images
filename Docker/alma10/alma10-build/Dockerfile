@@ -23,7 +23,9 @@ RUN echo "tsflags=nodocs" >> /etc/dnf/dnf.conf && \
                    # Needed by LCG
                    zstd libzstd-devel zlib-devel libuuid-devel lz4-devel \
                    # Useful to have
-                   strace && \
+                   strace \
+                   # Needed by Whizard to link process libraries
+                   libtirpc-devel && \
     # For building and CI
     dnf install -y ccache mold && \
     # Keep systemd-libs for ROOT's XRootD plugin.
