@@ -25,7 +25,9 @@ RUN echo "tsflags=nodocs" >> /etc/dnf/dnf.conf && \
                    # Useful to have
                    strace \
                    # Needed for LCG
-                   expat expat-devel motif motif-devel && \
+                   expat expat-devel motif motif-devel \
+                   # Needed by Whizard to link process libraries
+                   libtirpc-devel && \
     # For building and CI
     dnf install -y ccache mold && \
     # Not needed in a container (and not present in the AlmaLinux 10 base image)

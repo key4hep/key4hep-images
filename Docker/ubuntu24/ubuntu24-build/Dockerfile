@@ -4,7 +4,7 @@ FROM ubuntu:24.04
 RUN apt update -y && \
     apt upgrade -y && \
     DEBIAN_FRONTEND=noninteractive apt install -y --no-install-recommends \
-    build-essential git python3 python3-pip vim unzip zstd gfortran m4 file curl wget pkg-config rsync tzdata libgl1-mesa-dev libglu1-mesa libglu1-mesa-dev libkrb5-dev ccache mold strace liblz4-dev libzstd-dev zlib1g-dev libexpat1-dev gnupg openssh-client less \
+    build-essential git python3 python3-pip vim unzip zstd gfortran m4 file curl wget pkg-config rsync tzdata libgl1-mesa-dev libglu1-mesa libglu1-mesa-dev libkrb5-dev ccache mold strace liblz4-dev libzstd-dev libtirpc-dev zlib1g-dev libexpat1-dev gnupg openssh-client less \
     python3-requests python3-yaml && \
     apt clean && \
     rm -rf /var/lib/apt/lists/*
